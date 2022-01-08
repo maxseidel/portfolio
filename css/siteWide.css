@@ -142,7 +142,7 @@ a {
   list-style-type: none;
   justify-content: space-around;
   flex-shrink: 1;
-  transition: .3s;
+  /* transition: .3s; */
   cursor: pointer;
   width: max-content
 }
@@ -150,7 +150,7 @@ a {
 .nav-bar-item:hover {
   background-color: white;
   color: black;
-  transition: .5s;
+  /* transition: .5s; */
 }
 
 @media (max-width: 1450px) {
